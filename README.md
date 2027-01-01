@@ -13,4 +13,4 @@ Needs Python 3 with Tkinter.
     python library.py
 
 ## What I learned
-(Write 2-3 lines in your own words.)
+Through this project, I learned how a Python Tkinter app saves and reads data using an SQLite database. I also learned to use Git Bash to commit my files and push them to GitHub.
